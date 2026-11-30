@@ -5,3 +5,14 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: Lägg till en portföljflik på användarens aktivitetssida
+    settings:
+      portfolio_category: ID för portföljkategori. Ange 0 för alla kategorier
+      portfolio_tags: Taggar för portföljen
+      portfolio_icon: Ikon för portföljfliken och knappen på användarkortet
+      portfolio_thumbnail_style: Miniatyrbildsstil för portföljsidan (kräver att insticksmodulen discourse-topic-thumbnails är installerad och tillagd i det aktiva temat)
+      user_card_portfolio_link: Visa en portföljlänk på användarkorten?
+  portfolio: Portfölj
+  empty_portfolio: Den här portföljen är tom än så länge
+  empty_portfolio_link: Kom igång genom att lägga till ämnen i
